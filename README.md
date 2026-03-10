@@ -69,11 +69,3 @@ I’m especially interested in building intelligent robotic systems that can **p
 - 📧 **Email:** [artinxrune@gmail.com](mailto:artinxrune@gmail.com)
 
 ---
-
-<div align="center">
-
-### 🤍 Motto
-
-*"Build robotic systems that understand language, perceive the world, and navigate intelligently."*
-
-</div>
